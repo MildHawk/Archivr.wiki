@@ -7,7 +7,8 @@ Salient takeaways:
 * `master` represents a versioned, stable release
 * `develop` is the branch leading to a new release.
 * New `feature/<branchName>` features are cut from `develop`. This is where developers work.
-    * Feature branches merged into `develop` through a pull request. Merges occur with `--no-ff`.
+    * Feature branches are proposed to merge back into `develop` through a pull request.
+    * After pull request is approved, `develop` is checked out locally, the feature is merged using `--no-ff` (this can be automated with the use of the `git flow` script, and pushed back to GitHub. This will close the pull request.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
 * `release/<version>` branches are cut from develop.
     * No new features are added, only code cleanup and final testing.
@@ -38,7 +39,9 @@ feature/dogs               a1 -- a2
 develop        A -- B -- C 
 ```
 
-When you're ready to merge back to develop, make sure you've rebased your feature branch before submitting a pull request.
+When you're ready to merge back to develop, make sure you've rebased your feature branch before submitting a pull request. Otherwise, the project maintainer will need to rebase it themselves, which is just sad times.
+
+Project maintainers: Further details on how to locally rebase and merge a pull request are described [here](http://differential.com/blog/best-way-to-merge-a-github-pull-request). 
 
 # Other fun stuff
 
