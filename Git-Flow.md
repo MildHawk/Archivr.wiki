@@ -4,6 +4,7 @@ Follow the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) b
 
 Salient takeaways:
 
+* Do not fork the shared repo. All devs work off local clones of the shared repo.
 * `master` represents a versioned, stable release
 * `develop` is the branch leading to a new release.
 * New `feature/<branchName>` features are cut from `develop`. This is where developers work.
@@ -17,7 +18,7 @@ Salient takeaways:
 
 # The finer points of feature branches and merging
 
-You cut your feature `feature/dogs` from `develop`. You make some commits. Meanwhile, `develop` progresses when someone merges in their own feature. The current branch looks like this:
+You cut your feature `feature/dogs` from `develop`. You make some commits. Meanwhile, `develop` progresses when someone merges in their own feature. After the rebase, the current branch looks like this:
 
 ```
 feature/dogs          a1 -- a2    
