@@ -1,0 +1,1 @@
+Explain front end architecture here
