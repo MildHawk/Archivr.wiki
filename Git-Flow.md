@@ -31,7 +31,7 @@ git checkout feature/dogs
 git rebase develop
 ```
 
-You may run into merging conflicts; deal with them as necessary. Your resulting git history should look like this:
+You may run into merging conflicts; deal with them as necessary. If merge conflicts terrify you, seek help or read a tutorial -- they're not as scary as they seem. Your resulting git history should look like this:
 
 ```
 feature/dogs               a1 -- a2    
