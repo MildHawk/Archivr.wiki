@@ -1,0 +1,45 @@
+# Git Flow branching model 
+
+Follow the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) branching model. 
+
+Salient takeaways:
+
+* `master` represents a versioned, stable release
+* `develop` is the branch leading to a new release.
+* New `feature/<branchName>` features are cut from `develop`. This is where developers work.
+    * Feature branches merged into `develop` through a pull request.
+    * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
+* `release/<version>` branches are cut from develop.
+    * No new features are added, only code cleanup and final testing.
+    * Release branches are merged into the `master` and `develop` branches using the `--no-ff` option.
+
+# The finer points of feature branches and merging
+
+You cut your feature `feature/dogs` from `develop`. You make some commits. Meanwhile, `develop` progresses when someone merges in their own feature. The current branch looks like this:
+
+```
+feature/dogs          a1 -- a2    
+                     /
+develop        A -- B -- C 
+```
+
+Whether you continue work on `feature/dogs` or you want to merge in your own work, you need to **rebase** your feature branch with develop. Do it like this:
+
+```
+git checkout feature/dogs
+git rebase develop
+```
+
+You may run into merging conflicts; deal with them as necessary. Your resulting git history should look like this:
+
+```
+feature/dogs               a1 -- a2    
+                          /
+develop        A -- B -- C 
+```
+
+When you're ready to merge back to develop, make sure you've rebased your feature branch before submitting a pull request.
+
+# Other fun stuff
+
+Your pull requests should reference and close the associated issues in GitHub. Always write something like `fixes #34` or `closes #2` in your commit message. More info [here](https://help.github.com/articles/closing-issues-via-commit-messages/).
