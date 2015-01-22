@@ -15,6 +15,7 @@ Salient takeaways:
 * `release/<version>` branches are cut from develop.
     * No new features are added, only code cleanup and final testing.
     * Release branches are merged into the `master` and `develop` branches using the `--no-ff` option.
+* Only the `master` and `develop` branches stick around; all other branch prefixes (`feature`, `hotfix`, `support`, etc.) are temporary and should be deleted after they are merged to the appropriate location.
 
 # The finer points of feature branches and merging
 
