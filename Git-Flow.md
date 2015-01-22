@@ -7,6 +7,7 @@ Salient takeaways:
 * `master` represents a versioned, stable release
 * `develop` is the branch leading to a new release.
 * New `feature/<branchName>` features are cut from `develop`. This is where developers work.
+    * Name the branch to reference the issue it handles. E.g. `feature/add-more-dogs#3`. This will move the issue into the `Doing` column in Waffle.io.
     * Feature branches are proposed to merge back into `develop` through a pull request.
     * After pull request is approved, `develop` is checked out locally, the feature is merged using `--no-ff` (this can be automated with the use of the `git flow` script, and pushed back to GitHub. This will close the pull request.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
