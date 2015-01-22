@@ -43,6 +43,14 @@ develop        A -- B -- C
 
 When you're ready to merge back to develop, make sure you've rebased your feature branch before submitting a pull request. Otherwise, the project maintainer will need to rebase it themselves, which is just sad times.
 
+Once all is done, the history will look like this:
+
+```
+feature/dogs               a1 -- a2    
+                          /        \
+develop        A -- B -- C -------- D
+```
+
 Project maintainers: Further details on how to locally rebase and merge a pull request are described [here](http://differential.com/blog/best-way-to-merge-a-github-pull-request). 
 
 # Other fun stuff
