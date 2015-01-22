@@ -7,7 +7,7 @@ Salient takeaways:
 * `master` represents a versioned, stable release
 * `develop` is the branch leading to a new release.
 * New `feature/<branchName>` features are cut from `develop`. This is where developers work.
-    * Feature branches merged into `develop` through a pull request.
+    * Feature branches merged into `develop` through a pull request. Merges occur with `--no-ff`.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
 * `release/<version>` branches are cut from develop.
     * No new features are added, only code cleanup and final testing.
