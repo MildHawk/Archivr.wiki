@@ -27,9 +27,11 @@ feature/dogs          a1 -- a2
 develop        A -- B -- C 
 ```
 
-Whether you continue work on `feature/dogs` or you want to merge in your own work, you need to **rebase** your feature branch with develop. Do it like this:
+Whether you continue work on `feature/dogs` or you want to merge in your own work, you need to **rebase** your feature branch with develop. You'll need to pull down the changes on develop, then rebase. Do it like this:
 
 ```
+git checkout develop
+git pull origin develop
 git checkout feature/dogs
 git rebase develop
 ```
@@ -43,6 +45,14 @@ develop        A -- B -- C
 ```
 
 When you're ready to merge back to develop, make sure you've rebased your feature branch before submitting a pull request. Otherwise, the project maintainer will need to rebase it themselves, which is just sad times.
+
+After rebasing your feature branch, push it to the shared repo:
+
+```
+git push origin feature/<feature_name>
+```
+
+In GitHub, submit a pull request. Reference the issue that it closes.
 
 Once all is done, the history will look like this:
 
