@@ -5,7 +5,10 @@
 * `/`
     * Landing page for Archivr. Displays recent screenshots and provides a place for users to log in.
 * `/user/:username`
-    * Landing page for a user. Displays information about the user and lays out their screenshots. Contains three subviews:
+    * Landing page for a user. Displays information about the user and lays out their screenshots. This view contains two views:
+        * `profileBar@user` - displays user profile sidebar
+        * `screenshots@user` - displays public screenshots belonging to user
+    * Contains three nested views:
         * `/screenshotEdit/:screenshotName` 
                 * TODO - will show larger image with tools to annotate
         * `/screenshotAdd`
