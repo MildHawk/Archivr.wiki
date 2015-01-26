@@ -4,6 +4,8 @@
 
 * `/`
     * Landing page for Archivr. Displays recent screenshots and provides a place for users to log in.
+* '/signup'
+    * Contains a form to enter a username and password then signs them in and sends them to landing page for user
 * `/user/:username`
     * Landing page for a user. Displays information about the user and lays out their screenshots. This view contains two views:
         * `profileBar@user` - displays user profile sidebar
