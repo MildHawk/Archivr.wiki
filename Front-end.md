@@ -11,7 +11,7 @@
         * `/screenshotAdd`
                 * TODO - will show an input for a link and image name and button to execute 
                         * Button will activate phantom to get screenshot of page and will return with screenshotEdit           page
-        * '/screenshotPublic'
+        * `/screenshotPublic`
                 * TODO - will show all public screenshots for logged in user to browse
 
 # Technologies
