@@ -17,7 +17,7 @@ Salient takeaways:
     * Feature branches are proposed to merge back into `develop` through a pull request.
     * After pull request is approved, `develop` is checked out locally, the feature is merged using `--no-ff` (this can be automated with the use of the `git flow` script, and pushed back to GitHub. This will close the pull request.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
-* `release/<version>` branches are cut from develop.
+* `release-<version>` branches are cut from develop.
     * No new features are added, only code cleanup and final testing.
     * Release branches are merged into the `master` and `develop` branches using the `--no-ff` option.
 * Only the `master` and `develop` branches stick around; all other branch prefixes (`feature`, `hotfix`, `support`, etc.) are temporary and should be deleted after they are merged to the appropriate location.
