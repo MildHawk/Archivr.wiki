@@ -8,7 +8,7 @@
     * Landing page for a user. Displays information about the user and lays out their screenshots. Contains three subviews:
         * `/screenshotEdit/:screenshotName` 
                 * TODO - will show larger image with tools to annotate
-        * '/screenshotAdd'
+        * `/screenshotAdd`
                 * TODO - will show an input for a link and image name and button to execute 
                         * Button will activate phantom to get screenshot of page and will return with screenshotEdit           page
         * '/screenshotPublic'
