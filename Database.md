@@ -10,7 +10,7 @@ The user collection has the following key-value pairs:
 * _password_(String, required) --> Hashed password with bcrypt
 * _images_(Array) --> Array of screenshots ids that belong to that user. Ex: [23,43,12,4]
 * _galleries_(Array) --> Array of objects where the key is the name of the gallery and the value is an array of screenshot ids that belong to that gallery. Ex [{TravelPictures: [1,2,3]}, {OtherGallery: [10,21]}]
-*_createdAt_(Date)
+* _createdAt_(Date)
 
 ### Screenshot collection
 The screenshot collection has the following key-value pairs:
