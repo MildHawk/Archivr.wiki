@@ -5,7 +5,20 @@ The backend uses this technologies:
 * Passport --> 
 
 It exposes the following API endpoints to communicate data between client and server:
-* api/users/
+* api/user
   * GET
   * POST
-*
+
+*api/user/:username
+  *GET
+  *PUT
+  *DELETE
+
+*api/user/:username/screenshot/
+  *GET
+  *POST
+
+*api/user/:username/screenshot/:id
+  *GET
+  *PUT
+  *DELETE
