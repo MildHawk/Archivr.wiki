@@ -3,7 +3,7 @@ Welcome to the Archivr wiki!
 # Architecture
 
 * [Front-end](https://github.com/MildHawk/Archivr/wiki/Front-end)
-* Back-end
+* [Back-end](https://github.com/MildHawk/Archivr/wiki/Back-end)
 * Database
 
 # Development
