@@ -22,3 +22,18 @@ It exposes the following API endpoints to communicate data between client and se
   *GET
   *PUT
   *DELETE
+
+
+# Configuration and accessing environment variables.
+
+Some environment variables, such as API keys, will either be sourced from a file `local.env.json` or from the Heroku deployment environment. They will be kept in sync.
+
+Configuration variables can be accessed like so:
+
+```
+var config = require('/server/config/environment');
+// Returns config object with variables set on it. E.g.
+console.log(config.PORT);
+```
+
+The `config` module pulls from the environment variables AS WELL AS some configuration files (`production.js`, `development.js`, and `test.js`) in the `environment` folder. First look at the `production.js`, `development.js`, or `test.js` files in that folder to see if the variable you want is there, otherwise inspect `index.js` for defaults. 
