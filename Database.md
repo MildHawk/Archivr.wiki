@@ -1,8 +1,8 @@
 The database is implemented with Mongoose. 
 
 It has the following collections: 
-1. User
-1. Screenshot
+* User
+* Screenshot
 
 ### User collection
 The user collection has the following key-value pairs:
