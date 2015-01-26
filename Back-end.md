@@ -9,19 +9,19 @@ It exposes the following API endpoints to communicate data between client and se
   * GET
   * POST
 
-*api/user/:username
-  *GET
-  *PUT
-  *DELETE
+* api/user/:username
+  * GET
+  * PUT
+  * DELETE
 
-*api/user/:username/screenshot/
-  *GET
-  *POST
+* api/user/:username/screenshot/
+  * GET
+  * POST
 
-*api/user/:username/screenshot/:id
-  *GET
-  *PUT
-  *DELETE
+* api/user/:username/screenshot/:id
+  * GET
+  * PUT
+  * DELETE
 
 
 # Configuration and accessing environment variables.
