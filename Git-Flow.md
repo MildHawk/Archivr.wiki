@@ -7,8 +7,13 @@ Salient takeaways:
 * Do not fork the shared repo. All devs work off local clones of the shared repo.
 * `master` represents a versioned, stable release
 * `develop` is the branch leading to a new release.
-* New `feature/<branchName>` features are cut from `develop`. This is where developers work.
-    * Name the branch to reference the issue it handles. E.g. `feature/add-more-dogs#3`. This will move the issue into the `Doing` column in Waffle.io.
+* Available prefixes (modified for our group):
+    * `feature-`
+    * `release-`
+    * `hotfix-`
+    * `support-`    
+* New `feature-<branchName>-#<issueNumber>` features are cut from `develop`. This is where developers work.
+    * Name the branch to reference the issue it handles. E.g. `feature-add-more-dogs-#3`. This will move the issue into the `Doing` column in Waffle.io.
     * Feature branches are proposed to merge back into `develop` through a pull request.
     * After pull request is approved, `develop` is checked out locally, the feature is merged using `--no-ff` (this can be automated with the use of the `git flow` script, and pushed back to GitHub. This will close the pull request.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
@@ -17,29 +22,35 @@ Salient takeaways:
     * Release branches are merged into the `master` and `develop` branches using the `--no-ff` option.
 * Only the `master` and `develop` branches stick around; all other branch prefixes (`feature`, `hotfix`, `support`, etc.) are temporary and should be deleted after they are merged to the appropriate location.
 
+# Waffle.io integration
+
+* Append an issue number with `-#<issueNumber>` to track in waffle.io. E.g. creating branch `feature-setup-travis-#31` will take issue #31 and move it into "in progress" and assign it to you.
+* All feature branches should relate to an issue.
+* Pull requests should reference one or more issues.
+
 # The finer points of feature branches and merging
 
-You cut your feature `feature/dogs` from `develop`. You make some commits. Meanwhile, `develop` progresses when someone merges in their own feature. After the rebase, the current branch looks like this:
+You cut your feature `feature-dogs` from `develop`. You make some commits. Meanwhile, `develop` progresses when someone merges in their own feature. After the rebase, the current branch looks like this:
 
 ```
-feature/dogs          a1 -- a2    
+feature-dogs          a1 -- a2    
                      /
 develop        A -- B -- C 
 ```
 
-Whether you continue work on `feature/dogs` or you want to merge in your own work, you need to **rebase** your feature branch with develop. You'll need to pull down the changes on develop, then rebase. Do it like this:
+Whether you continue work on `feature-dogs` or you want to merge in your own work, you need to **rebase** your feature branch with develop. You'll need to pull down the changes on develop, then rebase. Do it like this:
 
 ```
 git checkout develop
 git pull origin develop
-git checkout feature/dogs
+git checkout feature-dogs
 git rebase develop
 ```
 
 You may run into merging conflicts; deal with them as necessary. If merge conflicts terrify you, seek help or read a tutorial -- they're not as scary as they seem. Your resulting git history should look like this:
 
 ```
-feature/dogs               a1 -- a2    
+feature-dogs               a1 -- a2    
                           /
 develop        A -- B -- C 
 ```
@@ -49,7 +60,7 @@ When you're ready to merge back to develop, make sure you've rebased your featur
 After rebasing your feature branch, push it to the shared repo:
 
 ```
-git push origin feature/<feature_name>
+git push origin feature-<feature_name>
 ```
 
 In GitHub, submit a pull request. Reference the issue that it closes.
@@ -57,7 +68,7 @@ In GitHub, submit a pull request. Reference the issue that it closes.
 Once all is done, the history will look like this:
 
 ```
-feature/dogs               a1 -- a2    
+feature-dogs               a1 -- a2    
                           /        \
 develop        A -- B -- C -------- D
 ```
