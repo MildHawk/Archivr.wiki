@@ -18,6 +18,6 @@ Test results are reported on Travis CI. Useful to check progress of your build o
 * [Latest build](https://travis-ci.org/MildHawk/Archivr)
 * [All builds](https://travis-ci.org/MildHawk/Archivr/builds)
 
-Travis builds everything pushed to it. This can pollute the history on pull requests where there are lots of commits, and take longer to check your PR build. To work around this, add `[skip ci]` somewhere in the commit message. Make sure you are building the last commit of your PR, though!
+Travis builds everything pushed to it. This can pollute the history on pull requests where there are lots of commits, and take longer to check your PR build. To work around this, add `[skip ci]` somewhere in the commit message. Make sure you are building the last commit of your PR, though! More info [here](http://docs.travis-ci.com/user/how-to-skip-a-build/).
 
 There is no current "production" app on Heroku. It will be created at a later time.
