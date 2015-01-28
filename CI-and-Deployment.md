@@ -2,8 +2,8 @@
 
 Archivr currently deploys to Heroku.
 
-* **[Development](archivr-dev.herokuapp.com)**
-* Deployment (TODO: to be created)
+* Development - local
+* [Deployment](archivr-dev.herokuapp.com)
 
 The app is managed under Andrew Smith's account.
 
