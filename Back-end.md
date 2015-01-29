@@ -5,6 +5,12 @@ The backend uses this technologies:
 * Cloudinary --> We use it to host the images
 
 It exposes the following API endpoints to communicate data between client and server:
+* api/auth/signup
+  * POST -> 
+
+* api/auth/login
+  * POST -> 
+
 * api/user
   * GET -> It returns an array that contains objects where each object is a user.
   * POST -> It creates a new user. You have to send a username and password in the request. 
