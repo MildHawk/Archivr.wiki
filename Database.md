@@ -15,11 +15,12 @@ The user collection has the following key-value pairs:
 ### Screenshot collection
 The screenshot collection has the following key-value pairs:
 * _url_(String, required) --> Ex: "http://www.google.com"
-* _originalImage_(String, required) --> Url of screenshot image without the notes. URL EXAMPLE
-* _annotatedImage_(String, required) --> Url of notes image made above the screenshot without the original screenshot as the background. URL EXAMPLE
+* _originalImage_(String, required) --> Url of screenshot image without the notes. 
+Ex: http://res.cloudinary.com/detd3ybi4/image/upload/v1422570180/bwiwsfpoldbdes5ruw5x.png
+* _annotatedImage_(String, required) --> Url of notes image made above the screenshot without the original screenshot as the background. 
 * _user_id_(ObjectId, required) --> Id of user that took the screenshot
 * _visits_(Number) --> Number of visits to that screenshot
 * _access_(String) --> Only possible values are public or private
 * _createdAt_(Date)
 
-The images are stored on ...
+The images are stored on Cloudinary
