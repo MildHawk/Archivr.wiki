@@ -1,27 +1,27 @@
 The backend uses this technologies: 
 * Express
-* Nightmare --> Useful library to automate tasks in the browser. We use it to take screenshots
+* Url-to-screenshot module --> It's based on PhantomJS. We use it to take screenshots.
 * Bcrypt --> We use it to hash passwords before storing them in the database
-* Passport --> 
+* Cloudinary --> We use it to host the images
 
 It exposes the following API endpoints to communicate data between client and server:
 * api/user
-  * GET
-  * POST
+  * GET -> It returns an array that contains objects where each object is a user.
+  * POST -> It creates a new user. You have to send a username and password in the request. 
 
 * api/user/:username
-  * GET
-  * PUT
-  * DELETE
+  * GET -> It returns an object with the user data.
+  * PUT -> It updates the user with the data sent in the request.
+  * DELETE -> It deletes the user.
 
 * api/user/:username/screenshot/
-  * GET
-  * POST
+  * GET -> It returns an array that contains all the screenshots taken by the user
+  * POST -> It creates a new screenshot associated with the user sent in the API endpoint. Also, you have to send the url that you want to take the screenshot from.
 
 * api/user/:username/screenshot/:id
-  * GET
-  * PUT
-  * DELETE
+  * GET -> It returns an object with the screenshot data.
+  * PUT -> It updates the screenshot with the data sent in the request
+  * DELETE -> It deletes the screenshot
 
 
 # Configuration and accessing environment variables.
