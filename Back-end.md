@@ -13,17 +13,17 @@ It exposes the following API endpoints to communicate data between client and se
 
 * api/user
   * GET -> It returns an array that contains objects where each object is a user.
-  * POST -> It creates a new user. You have to send a username and password in the request. 
+  * POST -> It creates a new user. You have to send a username and password in JSON format in the request. 
       Ex:`{'username': 'Joe', 'password': '0000'}`
 
 * api/user/:username
   * GET -> It returns an object with the user data.
-  * PUT -> It updates the user with the data sent in the request.
+  * PUT -> It updates the user with the data sent in JSON format in the request. Ex: `{'password': '1111'}`
   * DELETE -> It deletes the user.
 
 * api/user/:username/screenshot/
   * GET -> It returns an array that contains all the screenshots taken by the user
-  * POST -> It creates a new screenshot associated with the user sent in the API endpoint. Also, you have to send the url that you want to take the screenshot from.
+  * POST -> It creates a new screenshot associated with the user sent in the API endpoint. Also, you have to send the url that you want to take the screenshot from. Ex: `{"url": "http://www.google.com"}`
 
 * api/user/:username/screenshot/:id
   * GET -> It returns an object with the screenshot data.
