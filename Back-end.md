@@ -14,6 +14,7 @@ It exposes the following API endpoints to communicate data between client and se
 * api/user
   * GET -> It returns an array that contains objects where each object is a user.
   * POST -> It creates a new user. You have to send a username and password in the request. 
+      Ex:`{'username': 'Joe', 'password': '0000'}`
 
 * api/user/:username
   * GET -> It returns an object with the user data.
