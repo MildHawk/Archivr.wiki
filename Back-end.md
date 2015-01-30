@@ -24,8 +24,7 @@ It exposes the following API endpoints to communicate data between client and se
 
 * api/user/:username/screenshot/
   * GET -> It returns an array that contains all the screenshots taken by the user
-  * POST -> It creates a new screenshot associated with the user sent in the API endpoint. Also, you have to send the url that you want to take the screenshot from. Ex: `{"url": "http://www.google.com"}`
-
+  * POST -> It creates a new screenshot associated with the user sent in the API endpoint. Also, you have to send the url that you want to take the screenshot from as JSON in the request. Ex: `{"url": "http://www.google.com"}`
 * api/user/:username/screenshot/:id
   * GET -> It returns an object with the screenshot data.
   * PUT -> It updates the screenshot with the data sent in the request
