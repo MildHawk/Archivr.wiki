@@ -13,6 +13,7 @@ It exposes the following API endpoints to communicate data between client and se
 
 * api/user
   * GET -> It returns an array that contains objects where each object is a user.
+    You can pass the 'page' parameter with a value in the endpoint to paginate users in the front-end like so `api/users?page=3`
   * POST -> It creates a new user. You have to send a username and password in JSON format in the request. 
       Ex:`{'username': 'Joe', 'password': '0000'}`
 
