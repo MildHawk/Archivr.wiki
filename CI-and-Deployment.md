@@ -11,6 +11,8 @@ The app is managed under Andrew Smith's account.
 
 `Archivr` uses Travis CI for its continuous integration. All pull requests are run with `npm test`, which in turn triggers `gulp test`, which checks `lint`, `karma`, and `mocha` tasks. If any of them fail, the build errors out or fails.
 
+The Travis account is managed by Andrew Smith.
+
 Travis will automatically deploy the `develop` branch to `archivr-dev` app on Heroku after a successful build. It is effectively our gatekeeper to pushing good, clean code to the web.
 
 Test results are reported on Travis CI. Useful to check progress of your build or why it's not passing.
@@ -18,6 +20,10 @@ Test results are reported on Travis CI. Useful to check progress of your build o
 * [Latest build](https://travis-ci.org/MildHawk/Archivr)
 * [All builds](https://travis-ci.org/MildHawk/Archivr/builds)
 
-Travis builds everything pushed to it. This can pollute the history on pull requests where there are lots of commits, and take longer to check your PR build. To work around this, add `[skip ci]` somewhere in the commit message. Make sure you are building the last commit of your PR, though! More info [here](http://docs.travis-ci.com/user/how-to-skip-a-build/).
+## Travis and Mocha
 
-There is no current "production" app on Heroku. It will be created at a later time.
+Usually Travis will provide helpful error messages. However, if it crashes in the `mocha` tests, there will be no message. This is due to a workaround used to force `gulp` to exit after running the tests. In order to debug mocha tests, go into the `gulpfile.js` and read the notes on the task `gulp mocha`.
+
+## Travis and environment variables
+
+Environment variables are added to Travis to support necessary testing. These variables are entered manually through the [settings on the Travis page](http://docs.travis-ci.com/user/environment-variables/#Using-Settings). Keep these up-to-date, as the server will need these to run properly in the test environment.
