@@ -1,10 +1,3 @@
-# Heroku
-
-Archivr currently deploys to Heroku.
-
-* Development - local
-* [Production](archivr-dev.herokuapp.com) - Heroku
-
 The app is managed under Andrew Smith's account.
 
 # Travis CI
