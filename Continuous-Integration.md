@@ -2,17 +2,9 @@ The app is managed under Andrew Smith's account.
 
 # Travis CI
 
-`Archivr` uses Travis CI for its continuous integration. All pull requests are run with `npm test`, which in turn triggers `gulp test`, which checks `lint`, `karma`, and `mocha` tasks. If any of them fail, the build errors out or fails.
+`Archivr` uses Travis CI for its continuous integration. All pull requests are run with `npm test`, which in turn triggers `gulp test`, explained in the Testing wiki page. If any of them fail, the build errors out or fails.
 
 The [Travis account](https://travis-ci.org/MildHawk/Archivr) is managed by Andrew Smith.
-
-## Testing suite
-
-* `gulp lint` - checks JS files for syntax or style mistakes
-* `gulp karma` - runs client-side specs
-    * Uses mocha, chai, and Chrome
-* `gulp mocha` - runs server-side specs
-    * Uses mocha, chai, and supertest
 
 ## Test results
 
