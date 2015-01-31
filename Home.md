@@ -9,7 +9,7 @@ Welcome to the Archivr wiki!
 # Development
 
 * [Deployment](https://github.com/MildHawk/Archivr/wiki/Deployment)
-* [Continuous Integration](https://github.com/MildHawk/Archivr/wiki/CI-and-Deployment)
+* [Continuous Integration](https://github.com/MildHawk/Archivr/wiki/Continuous-Integration)
 * [Git Flow](https://github.com/MildHawk/Archivr/wiki/Git-Flow)
 * [Style guide](https://github.com/MildHawk/Archivr/blob/develop/STYLE-GUIDE.md)
 
