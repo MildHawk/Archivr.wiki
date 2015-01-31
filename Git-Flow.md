@@ -1,6 +1,8 @@
-# Git Flow branching model 
+# Git Flow
 
-Follow the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) branching model. 
+Maintained by Andrew Smith 
+
+Archivr follows the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) branching model. 
 
 Salient takeaways:
 
@@ -11,22 +13,29 @@ Salient takeaways:
     * `feature-`
     * `release-`
     * `hotfix-`
-    * `support-`    
-* New `feature-<branchName>-#<issueNumber>` features are cut from `develop`. This is where developers work.
-    * Name the branch to reference the issue it handles. E.g. `feature-add-more-dogs-#3`. This will move the issue into the `Doing` column in Waffle.io.
+    * `support-`
+* **Feature branches**    
+    * Format: `feature-<branchName>-#<issueNumber>` 
+    * Features are cut from `develop`. This is where developers work.
+    * Feature branches are rebased before submitting a pull request to simplify history graph and ease merging after PR approval
     * Feature branches are proposed to merge back into `develop` through a pull request.
-    * After pull request is approved, `develop` is checked out locally, the feature is merged using `--no-ff` (this can be automated with the use of the `git flow` script, and pushed back to GitHub. This will close the pull request.
+    * After pull request is approved, feature is merged with `--no-ff` (either through command line or using GitHub). Branch on shared repo is then deleted.
     * When `develop` has a new branch merged, all developers rebase their feature branch off the current `develop`.
-* `release-<version>` branches are cut from develop.
+* **Release branches** 
+    * `release-<version>` branches are cut from develop.
     * No new features are added, only code cleanup and final testing.
     * Release branches are merged into the `master` and `develop` branches using the `--no-ff` option.
+
 * Only the `master` and `develop` branches stick around; all other branch prefixes (`feature`, `hotfix`, `support`, etc.) are temporary and should be deleted after they are merged to the appropriate location.
 
 # Waffle.io integration
 
-* Append an issue number with `-#<issueNumber>` to track in waffle.io. E.g. creating branch `feature-setup-travis-#31` will take issue #31 and move it into "in progress" and assign it to you.
+Maintained by Andrew Smith
+
+* Append an issue number in the branch name with `-#<issueNumber>` to track in waffle.io. E.g. creating branch `feature-setup-travis-#31` will take issue #31 and move it into "in progress" and assign it to you.
 * All feature branches should relate to an issue.
 * Pull requests should reference one or more issues.
+* In comment for PR, reference issue being closed with keyword `Closes`. E.g. `Closes #31.` Will automatically move the card in Waffle to "Review"
 
 # The finer points of feature branches and merging
 
