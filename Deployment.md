@@ -5,6 +5,8 @@ Archivr currently deploys to Heroku.
 * Development - local
 * [Production](archivr-dev.herokuapp.com) - Heroku
 
+The Heroku app is managed by Andrew Smith.
+
 ## Buildpacks
 
 Archivr uses the multipack buildpack, because our application requires Ruby for SASS compiling, Node for the app, and Phantom for screenshot capturing.
