@@ -11,7 +11,9 @@ The app is managed under Andrew Smith's account.
 
 `Archivr` uses Travis CI for its continuous integration. All pull requests are run with `npm test`, which in turn triggers `gulp test`, which checks `lint`, `karma`, and `mocha` tasks. If any of them fail, the build errors out or fails.
 
-The Travis account is managed by Andrew Smith.
+The [Travis account](https://travis-ci.org/MildHawk/Archivr) is managed by Andrew Smith.
+
+## Travis and Heroku
 
 Travis will automatically deploy the `develop` branch to `archivr-dev` app on Heroku after a successful build. It is effectively our gatekeeper to pushing good, clean code to the web.
 
