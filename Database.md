@@ -17,13 +17,14 @@ The user collection has the following key-value pairs:
 ### Screenshot collection
 The screenshot collection has the following key-value pairs:
 * `url` (String, required) --> Ex: "http://www.google.com"
-* `originalImage`(String, required) --> Url of screenshot image without the notes. 
+* `originalImage` (String, required) --> Url of screenshot image without the notes. 
 Ex: http://res.cloudinary.com/detd3ybi4/image/upload/v1422570180/bwiwsfpoldbdes5ruw5x.png
-* `annotatedImage`(String, required) --> Url of notes image made above the screenshot without the original screenshot as the background. 
-* `user`id`(ObjectId, required) --> Id of user that took the screenshot
-* `visits`(Number) --> Number of visits to that screenshot
-* `access`(String) --> Only possible values are public or private
-* `createdAt`(Date)
+* `annotatedImage` (String, required) --> Url of notes image made above the screenshot without the original screenshot as the background. 
+* `originalImageId` (String) --> The `public_id` property of the file on Cloudinary
+* `username` (ObjectId, required) --> Id of user that took the screenshot
+* `visits` (Number) --> Number of visits to that screenshot
+* `access` (String) --> Only possible values are public or private
+* `createdAt` (Date)
 
 The images are stored on Cloudinary
 
