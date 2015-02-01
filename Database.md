@@ -24,3 +24,11 @@ Ex: http://res.cloudinary.com/detd3ybi4/image/upload/v1422570180/bwiwsfpoldbdes5
 * _createdAt_(Date)
 
 The images are stored on Cloudinary
+
+# Database Seeding
+
+The database is seeding for development environments. Seed data is stored in `server/config/seed.js`. Currently, it loads 2 sample users and 15 sample screenshots. The screenshots reference extant Cloudinary files.
+
+Seeding the database is called from `express.js`. 
+
+Configuration for which environments will use seeding can be set in the `/server/config/environment` files. Done by setting `seedDB` property to equal `true`.
