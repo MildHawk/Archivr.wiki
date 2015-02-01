@@ -4,7 +4,7 @@ Welcome to the Archivr wiki!
 
 * [Front-end](https://github.com/MildHawk/Archivr/wiki/Front-end)
 * [Back-end](https://github.com/MildHawk/Archivr/wiki/Back-end)
-* Database
+* [Database](https://github.com/MildHawk/Archivr/wiki/Database)
 
 # Development
 
