@@ -8,6 +8,7 @@ Welcome to the Archivr wiki!
 
 # Development
 
+* [Joining the Team](https://github.com/MildHawk/Archivr/wiki/Joining-the-Team)
 * [Deployment](https://github.com/MildHawk/Archivr/wiki/Deployment)
 * [Continuous Integration](https://github.com/MildHawk/Archivr/wiki/Continuous-Integration)
 * [Testing](https://github.com/MildHawk/Archivr/wiki/Testing)
