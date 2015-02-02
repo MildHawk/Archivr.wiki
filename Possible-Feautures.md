@@ -1,4 +1,4 @@
--Add more personzalied screenshots on back-end. See https://www.npmjs.com/package/url-to-screenshot#screenshotclip
+-Add more personalized screenshots on back-end. See https://www.npmjs.com/package/url-to-screenshot#screenshotclip
 
 -Create chrome extension to let the user select the part of the screen to take the screenshot from
 
