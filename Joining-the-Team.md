@@ -11,3 +11,9 @@ The current Scrum Master will add you as a [collaborator on Heroku](https://devc
 # Travis
 
 Travis is associated with the Mildhawk organization. As long as you are a member, you have access to the Travis account. Go to [Travis CI](travis-ci.org), log in with your GitHub account, and then you'll have access.
+
+# Environment Variables
+
+We have a bunch of local environment variables to support automatic setup of deployment in different environments (development, production).
+
+For security concerns, this file is not publicly available. When you decide to join the team, the file will be shared with you. Contact Andrew Smith for the file.
