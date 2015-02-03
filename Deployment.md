@@ -9,7 +9,7 @@ The Heroku app is managed by Andrew Smith.
 
 ## Deployment branch
 
-Heroku deploys from the `develop` branch. **TODO:** this is not proper form. Normally, production environment should deploy from `master`, as per the git flow branching model. 
+Heroku deploys from the `develop` branch. **TODO:** this is not proper form. Normally, production environment should deploy from `master`, as per the [git flow branching model](https://github.com/MildHawk/Archivr/wiki/Git-Flow). 
 
 ## Buildpacks
 
