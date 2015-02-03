@@ -7,6 +7,10 @@ Archivr currently deploys to Heroku.
 
 The Heroku app is managed by Andrew Smith.
 
+## Deployment branch
+
+Heroku deploys from the `develop` branch. **TODO:** this is not proper form. Normally, production environment should deploy from `master`, as per the git flow branching model. 
+
 ## Buildpacks
 
 Archivr uses the multipack buildpack, because our application requires Ruby for SASS compiling, Node for the app, and Phantom for screenshot capturing.
